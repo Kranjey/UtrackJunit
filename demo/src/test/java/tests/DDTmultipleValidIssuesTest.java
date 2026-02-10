@@ -6,7 +6,7 @@ import org.junit.jupiter.params.provider.CsvFileSource;
 
 import io.restassured.RestAssured;
 
-public class BDDmultipleValidIssuesTest extends BaseTest{
+public class DDTmultipleValidIssuesTest extends BaseTest{
 
     @ParameterizedTest
     @CsvFileSource(resources = "/test-data-positive.csv", numLinesToSkip = 1)
