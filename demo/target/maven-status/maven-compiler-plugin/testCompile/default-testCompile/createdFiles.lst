@@ -3,7 +3,6 @@ tests\createIssueWithoutAuthTest.class
 dto\ApiResponse.class
 tests\invalidTokenReturnsErrorResponseTest.class
 tests\nonExistentProjectReturnsNotFoundTest.class
-tests\UtrackTests.class
 dto\ApiResponse$Metadata.class
 tests\BDDmultipleValidIssuesTest.class
 tests\validIssueReturnsApiResponseTest.class

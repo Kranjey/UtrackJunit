@@ -3,7 +3,7 @@ package tests;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
-import static tests.UtrackTests.objectMapper;
+import static tests.BaseTest.objectMapper;
 
 import java.util.List;
 
