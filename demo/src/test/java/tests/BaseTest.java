@@ -6,7 +6,7 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import io.restassured.RestAssured;
 import io.restassured.specification.RequestSpecification;
 
-public abstract class UtrackTests {
+public abstract class BaseTest {
 
     public static RequestSpecification spec;
     private static final String BASE_URL = System.getProperty("youtrack.url", "http://localhost:8080");

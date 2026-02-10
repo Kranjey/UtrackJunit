@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 
-public class invalidTokenReturnsErrorResponseTest extends UtrackTests{
+public class invalidTokenReturnsErrorResponseTest extends BaseTest{
     @Test
     @DisplayName("NEGATIVE: Invalid token returns 401 Unauthorized")
     void invalidTokenReturnsErrorResponse() {

@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 
-public class nonExistentProjectReturnsNotFoundTest extends UtrackTests{
+public class nonExistentProjectReturnsNotFoundTest extends BaseTest{
     @Test
     @DisplayName("NEGATIVE: Non-existent project returns 404 Not Found")
     void nonExistentProjectReturnsNotFound() {

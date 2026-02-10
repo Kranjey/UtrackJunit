@@ -8,7 +8,7 @@ import org.junit.jupiter.api.Test;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 
-public class createIssueWithoutAuthTest extends UtrackTests{
+public class createIssueWithoutAuthTest extends BaseTest{
     @Test
     @DisplayName("NEGATIVE: Create issue without Authorization")
     void createIssueWithoutAuth() {

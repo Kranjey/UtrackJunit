@@ -19,7 +19,7 @@ import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 
-public class validIssueReturnsApiResponseTest extends UtrackTests{
+public class validIssueReturnsApiResponseTest extends BaseTest{
     // =============== ПОЗИТИВНЫЕ ТЕСТЫ ===============
     @Test
     @DisplayName("POSITIVE: Valid issue returns successful response")
