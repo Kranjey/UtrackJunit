@@ -1,4 +1,7 @@
-tests\UtrackTests.class
-dto\ApiResponse$Metadata.class
+tests\validIssueReturnsApiResponse$1.class
+tests\BDDmultipleValidIssues.class
 dto\ApiResponse.class
-tests\UtrackTests$1.class
+tests\nonExistentProjectReturnsNotFound.class
+tests\createIssueWithoutAuth.class
+dto\ApiResponse$Metadata.class
+tests\invalidTokenReturnsErrorResponse.class
