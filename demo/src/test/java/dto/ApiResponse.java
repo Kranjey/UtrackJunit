@@ -3,17 +3,15 @@ package dto;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
 
-// Автоматически игнорирует неизвестные поля в JSON-ответе
 @JsonIgnoreProperties(ignoreUnknown = true)
 public class ApiResponse {
     
-    private String id;          // issueId или projectId
+    private String id;         
     private String type;
     @JsonProperty("customValue")
     private String customValue;
     private Metadata metadata;
     
-    // Геттеры (обязательны для десериализации Jackson)
     public String getId() { return id; }
     public String getType() { return type; }
     public String getCustomValue() { return customValue; }
