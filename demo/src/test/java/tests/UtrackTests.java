@@ -21,5 +21,4 @@ public abstract class UtrackTests {
                 .contentType("application/json")
                 .accept("application/json");
     }
-
 }
