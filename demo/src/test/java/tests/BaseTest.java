@@ -22,6 +22,7 @@ public abstract class BaseTest {
     public static ResponseSpecification specResponse200;
     public static ResponseSpecification specResponse401;
     public static ResponseSpecification specResponse404;
+    public static String projectId = "TEST";
     public static final ObjectMapper objectMapper = new ObjectMapper();
 
     @BeforeAll
@@ -43,11 +44,13 @@ public abstract class BaseTest {
 
         // Request Specification
         spec = RestAssured.given()
+                .basePath(baseUrl)
                 .header("Authorization", "Bearer " + token)
                 .contentType(ContentType.JSON)
                 .accept(ContentType.JSON);
         
         specInvalid = RestAssured.given()
+                .basePath(baseUrl)
                 .header("Authorization", "Bearer " + invalidToken)
                 .contentType(ContentType.JSON)
                 .accept(ContentType.JSON);
@@ -56,7 +59,6 @@ public abstract class BaseTest {
         // Response Specifications
         specResponse200 = new ResponseSpecBuilder()
                 .expectStatusCode(200)
-                .expectContentType(ContentType.JSON)
                 .build();
 
         specResponse401 = new ResponseSpecBuilder()

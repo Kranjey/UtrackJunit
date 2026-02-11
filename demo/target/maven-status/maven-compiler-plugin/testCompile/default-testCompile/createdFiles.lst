@@ -1,3 +1,9 @@
-tests\BaseTest.class
-dto\ApiResponse$Metadata.class
 dto\ApiResponse.class
+tests\Issue_CheckingListOfIssues_200OK_.class
+tests\BaseTest.class
+tests\Issue_DDTmultipleValidIssues_200OK_Test.class
+tests\Project_NotExistedProject_404Error_Test.class
+tests\Issue_CheckingListOfIssues_200OK_$1.class
+tests\Login_InvalidToken_401Error_Test.class
+tests\createIssue_WithoutAuth_401Error_Test.class
+dto\ApiResponse$Metadata.class
