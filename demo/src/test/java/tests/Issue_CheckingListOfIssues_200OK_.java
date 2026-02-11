@@ -19,7 +19,7 @@ import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 
-public class validIssueReturnsApiResponseTest extends BaseTest{
+public class Issue_CheckingListOfIssues_200OK_ extends BaseTest{
     // =============== ПОЗИТИВНЫЕ ТЕСТЫ ===============
     @Test
     @DisplayName("POSITIVE: Valid issue returns successful response")
@@ -28,11 +28,10 @@ public class validIssueReturnsApiResponseTest extends BaseTest{
         Response response = RestAssured.given()
                 .spec(spec)
                 .when()
-                .get("/api/issues/")
-                .then()
-                .statusCode(200)
+                .get("/api/issues/");
+                response.then().spec(specResponse200)
                 .extract().response();
-        
+
         String responseBody = response.getBody().asString();
         if (responseBody.trim().startsWith("[")) {
             List<ApiResponse> list = objectMapper.readValue(responseBody, new TypeReference<List<ApiResponse>>() {});

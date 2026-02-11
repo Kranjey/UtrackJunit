@@ -1,7 +1,7 @@
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\dto\ApiResponse.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\BaseTest.java
-C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\BDDmultipleValidIssuesTest.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\createIssueWithoutAuthTest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\DDTmultipleValidIssuesTest.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\invalidTokenReturnsErrorResponseTest.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\nonExistentProjectReturnsNotFoundTest.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\validIssueReturnsApiResponseTest.java
