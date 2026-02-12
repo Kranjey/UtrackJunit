@@ -14,22 +14,23 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonMappingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
+
+import Specs.Request.CrudRequest;
+import Specs.Response.CodeResponse;
 import dto.ApiResponse;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 
-public class Issue_CheckingListOfIssues_200OK_ extends BaseTest{
+public class IssueCheckingListOfIssues200OK extends BaseTest{
     // =============== ПОЗИТИВНЫЕ ТЕСТЫ ===============
     @Test
     @DisplayName("POSITIVE: Valid issue returns successful response")
     void validIssueReturnsApiResponse() throws JsonMappingException, JsonProcessingException {
         
-        Response response = RestAssured.given()
-                .spec(spec)
-                .when()
-                .get("/api/issues/");
-                response.then().spec(specResponse200)
+        Response response = (Response) RestAssured.given()
+                .spec(CrudRequest.specGet);
+                response.then().spec(CodeResponse.specResponse200)
                 .extract().response();
 
         String responseBody = response.getBody().asString();

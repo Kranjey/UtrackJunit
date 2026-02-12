@@ -6,19 +6,18 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+import Specs.Request.CrudRequest;
+import Specs.Response.CodeResponse;
 import io.restassured.RestAssured;
 import io.restassured.response.Response;
 
-public class Login_InvalidToken_401Error_Test extends BaseTest{
+public class LoginInvalidToken401ErrorTest extends BaseTest{
     @Test
     @DisplayName("NEGATIVE: Invalid token returns 401 Unauthorized")
     void invalidTokenReturnsErrorResponse() {
-        Response response = RestAssured
+        Response response = (Response) RestAssured
                 .given()
-                .spec(specInvalid)
-                .when()
-                .get("/api/issues/TASK-1/");
-                response.then().spec(specResponse401)
-                .extract().response();
+                .spec(CrudRequest.specGet401);
+                response.then().spec(CodeResponse.specResponse401);
     }
 }
