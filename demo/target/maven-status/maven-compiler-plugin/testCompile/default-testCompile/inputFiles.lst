@@ -1,8 +1,12 @@
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\dto\ApiResponse.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\dto\IssueRequest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\Specs\GWT\GWTCrud.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\Specs\Request\AuthRequest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\Specs\Request\CrudRequest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\Specs\Response\CodeResponse.java
 C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\BaseTest.java
-C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\createIssue_WithoutAuth_401Error_Test.java
-C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\Issue_CheckingListOfIssues_200OK_.java
-C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\Issue_DDTmultipleValidIssues_200OK_Test.java
-C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\Login_InvalidToken_401Error_Test.java
-C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\Project_NotExistedProject_404Error_Test.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\CreateIssueWithoutAuth401ErrorTest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\IssueCheckingListOfIssues200OK.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\IssueDDTmultipleValidIssues200OKTest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\LoginInvalidToken401ErrorTest.java
+C:\Users\79371\source\UtrackJunit\demo\src\test\java\tests\ProjectNotExistedProject404ErrorTest.java

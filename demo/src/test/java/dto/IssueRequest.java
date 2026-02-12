@@ -6,16 +6,16 @@ public class IssueRequest {
     public class Project {
     
     @JsonProperty("id")
-    private String id;
+    private String issueid;
     public Project() {}
-    public Project(String id) {
-        this.id = id;
+    public Project(String issueid) {
+        this.issueid = issueid;
     }
     public String getId() {
-        return id;
+        return issueid;
     }
-    public void setId(String id) {
-        this.id = id;
+    public void setId(String issueid) {
+        this.issueid = issueid;
     }
 }
     @JsonProperty("project")

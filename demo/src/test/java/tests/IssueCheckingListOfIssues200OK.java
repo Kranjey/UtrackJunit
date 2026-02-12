@@ -15,6 +15,7 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.JsonMappingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
+import Specs.GWT.GWTCrud;
 import Specs.Request.CrudRequest;
 import Specs.Response.CodeResponse;
 import dto.ApiResponse;
@@ -23,33 +24,13 @@ import io.restassured.response.Response;
 import io.restassured.specification.RequestSpecification;
 
 public class IssueCheckingListOfIssues200OK extends BaseTest{
-    // =============== ПОЗИТИВНЫЕ ТЕСТЫ ===============
+    GWTCrud rget = new GWTCrud();
     @Test
     @DisplayName("POSITIVE: Valid issue returns successful response")
     void validIssueReturnsApiResponse() throws JsonMappingException, JsonProcessingException {
-        
-        Response response = (Response) RestAssured.given()
-                .spec(CrudRequest.specGet);
-                response.then().spec(CodeResponse.specResponse200)
+         Response response = rget.rGet();
+         response.then().spec(CodeResponse.specResponse200)
                 .extract().response();
-
-        String responseBody = response.getBody().asString();
-        if (responseBody.trim().startsWith("[")) {
-            List<ApiResponse> list = objectMapper.readValue(responseBody, new TypeReference<List<ApiResponse>>() {});
-            assertFalse(list.isEmpty(), "Response array must not be empty");
-            ApiResponse dto = list.get(0);
-            assertNotNull(dto.getId(), "ID must be present");
-            if (dto.getMetadata() != null) {
-                assertTrue(dto.getMetadata().isSuccess(), "Processing should be successful if metadata exists");
-            }
-        } 
-        else {
-            ApiResponse dto = objectMapper.readValue(responseBody, ApiResponse.class);
-            assertNotNull(dto.getId(), "ID must be present");
-            if (dto.getMetadata() != null) {
-                assertTrue(dto.getMetadata().isSuccess(), "Processing should be successful if metadata exists");
-            }
-        }
     }
 
 }

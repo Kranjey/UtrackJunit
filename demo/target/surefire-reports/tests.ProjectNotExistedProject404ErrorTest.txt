@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: tests.ProjectNotExistedProject404ErrorTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 2.053 s -- in tests.ProjectNotExistedProject404ErrorTest
